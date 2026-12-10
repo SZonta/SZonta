@@ -16,6 +16,10 @@
   </a>
 </p>
 
+<p align="center">
+  🇺🇸 <b>English</b> · 🇧🇷 <a href="./README.pt-BR.md">Português (BR)</a>
+</p>
+
 ---
 
 ### About Me
