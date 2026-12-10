@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1d2652" />
+      <stop offset="100%" stop-color="#10142a" />
+    </linearGradient>
+  </defs>
+
+  <!-- Hard shadow + card frame -->
+  <rect x="8" y="10" width="886" height="202" rx="16" fill="#0b0f24" />
+  <rect x="4" y="4" width="886" height="202" rx="16" fill="url(#sky)" stroke="#facc15" stroke-width="3" />
+
+  <!-- Twinkling stars -->
+  <circle cx="72" cy="48" r="2.2" fill="#fde047">
+    <animate attributeName="opacity" values="0.25;1;0.25" dur="2.6s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="148" cy="158" r="1.8" fill="#fde047">
+    <animate attributeName="opacity" values="0.9;0.2;0.9" dur="3.1s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="215" cy="40" r="1.5" fill="#fffdf5">
+    <animate attributeName="opacity" values="0.3;0.95;0.3" dur="2.2s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="710" cy="44" r="2.2" fill="#fde047">
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="2.9s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="792" cy="148" r="1.8" fill="#fde047">
+    <animate attributeName="opacity" values="1;0.25;1" dur="2.4s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="834" cy="64" r="1.6" fill="#fffdf5">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="3.4s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- 4-point star emblem -->
+  <path d="M447 30 L451 40 L461 44 L451 48 L447 58 L443 48 L433 44 L443 40 Z" fill="#facc15">
+    <animate attributeName="opacity" values="0.7;1;0.7" dur="2.4s" repeatCount="indefinite" />
+  </path>
+
+  <!-- Main typography -->
+  <text x="447" y="102" text-anchor="middle" fill="#fffdf5" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="40" font-weight="700" letter-spacing="-0.5">
+    Saulo Zonta
+  </text>
+  <text x="447" y="138" text-anchor="middle" fill="#facc15" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="16" font-weight="700" letter-spacing="0.4">
+    Full Stack Software Engineer · C# · .NET · React · Next.js · TypeScript
+  </text>
+  <text x="447" y="168" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="500">
+    B2B Production Systems (Azul / 5by5) · Clean Architecture · AI-Assisted Engineering
+  </text>
+</svg>

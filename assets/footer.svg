@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="60" viewBox="0 0 900 60" fill="none">
+  <rect x="4" y="4" width="892" height="52" rx="12" fill="#10142a" stroke="#2b3467" stroke-width="2" />
+  <circle cx="48" cy="30" r="2" fill="#fde047">
+    <animate attributeName="opacity" values="0.25;1;0.25" dur="2.5s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="852" cy="30" r="2" fill="#fde047">
+    <animate attributeName="opacity" values="1;0.25;1" dur="2.5s" repeatCount="indefinite" />
+  </circle>
+  <text x="450" y="34" text-anchor="middle" fill="#cbd5e1" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="12.5" font-weight="600">
+    szonta.github.io · Osasco, SP, Brazil
+  </text>
+</svg>
