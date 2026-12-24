@@ -52,20 +52,15 @@
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h4><a href="https://github.com/SZonta/quadra">Quadra</a></h4>
       <p>Motor client-side de fechamento mensal e conciliação determinística de planilhas (<code>1:1</code> / <code>1:N</code>, Largest Remainder Method, precisão em <code>bigint</code>).</p>
       <p><sub><code>React 19</code> · <code>TypeScript</code> · <code>Web Worker</code> · <code>Clean Architecture</code> · <code>Vitest</code></sub></p>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h4><a href="https://github.com/SZonta/contraponto">Contraponto</a></h4>
       <p>App desktop Windows que une <b>Claude Code</b> (Claude Agent SDK) e <b>Codex</b> (JSON-RPC/stdio) em um chat compartilhado com undo via shadow-git e tarefas agendadas.</p>
       <p><sub><code>Electron</code> · <code>React 19</code> · <code>TypeScript</code> · <code>SQLite</code> · <code>Vitest</code></sub></p>
-    </td>
-    <td width="33%" valign="top">
-      <h4><a href="https://github.com/SZonta/fita-sem-etiqueta">Fita Sem Etiqueta</a></h4>
-      <p>Jogo de terror VHS em primeira pessoa ambientado em uma locadora brasileira de 1996, com renderização Forward+ Vulkan, física Jolt e localização <code>pt/en/es</code>.</p>
-      <p><sub><code>Godot 4</code> · <code>C#</code> · <code>.NET 10</code> · <code>Vulkan</code> · <code>Blender</code></sub></p>
     </td>
   </tr>
 </table>
